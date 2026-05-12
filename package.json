@@ -1,0 +1,11 @@
+{
+  "name": "book-tracker",
+  "version": "1.0.0",
+  "description": "Book Tracker System with Authentication and CRUD",
+  "scripts": {
+    "start": "json-server --watch server/db.json --port 3000"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
